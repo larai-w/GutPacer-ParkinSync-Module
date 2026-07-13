@@ -27,9 +27,12 @@ jobs:
           role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ secrets.AWS_REGION }}
 
+      # Handler is index.handler, so index.mjs must sit at the zip root.
+      # -j strips the backend/notifier/ path (previously the file was zipped
+      # with its full path, which would not resolve at runtime).
       - name: Package Lambda code
         run: |
-          zip function.zip backend/notifier/index.mjs
+          zip -j function.zip backend/notifier/index.mjs
 
       - name: Deploy to Lambda
         run: |
