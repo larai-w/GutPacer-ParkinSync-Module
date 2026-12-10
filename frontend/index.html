@@ -1268,7 +1268,7 @@
                     <div class="flex flex-wrap gap-1.5 text-xs">`;
                 
                 if (bowelStatus(log) === 'observed') {
-                    const bowelDetail = escapeHtml(log.bowel.amount) + '・' + escapeHtml(log.bowel.type)
+                    const bowelDetail = escapeHtml(log.bowel.amount || '量未記入') + '・' + escapeHtml(log.bowel.type)
                         + (log.bowel.difficult === true ? '・出にくい' : '');
                     html += `<span class="bg-amber-100 text-amber-800 font-bold px-2.5 py-1 rounded-sm">💩 便: あり [${bowelDetail}]</span>`;
                 } else {
@@ -1399,7 +1399,7 @@
                     ? '★'.repeat(log.condition) + '☆'.repeat(5 - log.condition)
                     : 'ー';
                 const bowelText = bowelStatus(log) === 'observed'
-                    ? `あり（${escapeHtml(log.bowel.amount)}・${escapeHtml(log.bowel.type)}${log.bowel.difficult === true ? '・出にくい' : ''}）`
+                    ? `あり（${escapeHtml(log.bowel.amount || '量未記入')}・${escapeHtml(log.bowel.type)}${log.bowel.difficult === true ? '・出にくい' : ''}）`
                     : bowelStatus(log) === 'confirmed_none' ? 'なし（確認済み）' : '未確認・記録なし';
                 const careList = [];
                 if (log.enema) careList.push('浣腸');
