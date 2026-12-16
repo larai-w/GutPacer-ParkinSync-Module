@@ -1283,9 +1283,9 @@
                 }
                 
                 let medList = [];
-                if (log.meds.morning) medList.push('朝');
-                if (log.meds.noon) medList.push('昼');
-                if (log.meds.evening) medList.push('夜');
+                if (log.meds?.morning) medList.push('朝');
+                if (log.meds?.noon) medList.push('昼');
+                if (log.meds?.evening) medList.push('夜');
                 
                 if (medList.length > 0) {
                     html += `<span class="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-1 rounded-sm">💊 薬: ${medList.join('・')}</span>`;
@@ -1346,9 +1346,9 @@
                 ? `便あり（${logEntry.bowel.amount}・${logEntry.bowel.type}${logEntry.bowel.difficult ? '・出にくい' : ''}）`
                 : bowelStatus(logEntry) === 'confirmed_none' ? '便なし（確認済み）' : '排便：未確認・記録なし';
             const medicationTimes = [
-                ['朝', logEntry.meds.morning],
-                ['昼', logEntry.meds.noon],
-                ['夜', logEntry.meds.evening],
+                ['朝', logEntry.meds?.morning],
+                ['昼', logEntry.meds?.noon],
+                ['夜', logEntry.meds?.evening],
             ]
                 .filter(([, taken]) => taken)
                 .map(([label]) => label)
@@ -1405,9 +1405,9 @@
                 if (log.enema) careList.push('浣腸');
                 if (log.manualHelp) careList.push('摘便ヘルプ');
                 const medList = [];
-                if (log.meds.morning) medList.push('朝');
-                if (log.meds.noon) medList.push('昼');
-                if (log.meds.evening) medList.push('夜');
+                if (log.meds?.morning) medList.push('朝');
+                if (log.meds?.noon) medList.push('昼');
+                if (log.meds?.evening) medList.push('夜');
 
                 rows += `
                     <tr style="border-bottom: 1px solid #e2e8f0;">
