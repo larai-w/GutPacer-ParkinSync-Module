@@ -163,7 +163,7 @@ Use synthetic examples. Keep care records, credentials and private working mater
 
 Further reading: [delivery management](docs/PROJECT_MANAGEMENT.md), [delivered work](docs/TASKS.md), [display evaluation](docs/DISPLAY_DIRECTION_EVALUATION.md), and [public copy boundaries](docs/PUBLIC_COPY_AUDIT.md). Development is solo and AI-assisted; implementation and test evidence should be reviewed directly.
 
-Related open-source work: [Home Assistant accessibility](https://github.com/home-assistant/frontend/pull/54083), [Microduck camera snapshots](https://github.com/pollen-robotics/microduck/pull/241), and [stack-chan sample synchronization](https://github.com/stack-chan/stack-chan/pull/702).
+Related open-source work: [Home Assistant accessibility](https://github.com/home-assistant/frontend/pull/54083), [Microduck camera snapshots](https://github.com/pollen-robotics/microduck/pull/241), and [stack-chan mod READMEs](https://github.com/stack-chan/stack-chan/pull/904) (in review).
 
 ## License
 
